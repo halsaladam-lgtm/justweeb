@@ -89,6 +89,22 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
 .ca .btn { font-size: 16px; padding: 6px 14px; box-shadow: 3px 3px 0 var(--ink); }
 .wide { grid-column: 1 / -1; }
 
+/* episodes and memes */
+.gallery { padding: 0 40px 44px; background: #fff; }
+.gallery h2 { margin: 0 0 6px; font-size: 32px; }
+.gallery .lede { margin: 0 0 18px; font-size: 19px; }
+.eps { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; margin-bottom: 40px; }
+.ep { margin: 0; border: 4px solid var(--ink); border-radius: 6px 14px 8px 12px; overflow: hidden; background: #000; }
+.ep video { display: block; width: 100%; height: auto; }
+.ep figcaption { background: #fff; padding: 10px 14px; font-weight: 700; font-size: 18px; border-top: 4px solid var(--ink); }
+.memes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
+.meme { display: block; border: 4px solid var(--ink); border-radius: 8px 12px 6px 14px; overflow: hidden; background: #fff;
+  box-shadow: 4px 4px 0 var(--ink); color: var(--ink); text-decoration: none; }
+.meme img { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.meme span { display: block; padding: 6px 10px; font-weight: 700; font-size: 15px; border-top: 4px solid var(--ink); }
+.meme:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink); }
+.meme:focus-visible { outline: 4px dashed var(--purple); outline-offset: 4px; }
+
 /* status bar and palette */
 .palette { display: flex; flex-wrap: wrap; gap: 3px; padding: 8px 12px 0; }
 .palette i { width: 22px; height: 22px; border: 2px inset #fff; display: block; }
@@ -103,6 +119,8 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
   .weeb { max-width: 280px; margin-top: 10px; }
   .cloud { display: none; }
   .panels { grid-template-columns: 1fr; padding: 24px 16px 30px; }
+  .gallery { padding: 0 16px 30px; }
+  .memes { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .canvas { margin: 6px; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -121,6 +139,8 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
   <nav class="menubar" aria-label="Page">
     <a href="#about"><span>A</span>bout</a>
     <a href="#get"><span>G</span>et $WEEB</a>
+    <a href="#episodes"><span>E</span>pisodes</a>
+    <a href="#memes"><span>M</span>emes</a>
     <a id="navX" href="#" hidden><span>X</span></a>
     <a id="navTg" href="#" hidden><span>T</span>elegram</a>
   </nav>
@@ -162,6 +182,25 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
         </div>
       </section>
     </div>
+
+    <section class="gallery" id="episodes">
+      <h2>Episodes</h2>
+      <p class="lede">The $WEEB anime, drawn in Paint with a mouse.</p>
+      <div class="eps">
+        <figure class="ep"><video src="/episodes/episode-1.mp4" poster="/episodes/episode-1.jpg" controls playsinline preload="none"></video><figcaption>Episode 1: The Red Candle</figcaption></figure>
+        <figure class="ep"><video src="/episodes/episode-2.mp4" poster="/episodes/episode-2.jpg" controls playsinline preload="none"></video><figcaption>Episode 2: The Sniper</figcaption></figure>
+      </div>
+      <h2 id="memes">Memes</h2>
+      <p class="lede">Take them, post them. Tap one to download it.</p>
+      <div class="memes">
+          <a class="meme" href="/memes/01-red-candle.jpg" download><img src="/memes/01-red-candle-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: Red candle appeared"><span>Red candle appeared</span></a>
+          <a class="meme" href="/memes/02-touch-grass.jpg" download><img src="/memes/02-touch-grass-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: Touch grass?"><span>Touch grass?</span></a>
+          <a class="meme" href="/memes/03-before-after.jpg" download><img src="/memes/03-before-after-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: Before and after"><span>Before and after</span></a>
+          <a class="meme" href="/memes/04-starter-pack.jpg" download><img src="/memes/04-starter-pack-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: The starter pack"><span>The starter pack</span></a>
+          <a class="meme" href="/memes/05-reading-the-chart.jpg" download><img src="/memes/05-reading-the-chart-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: Reading the chart"><span>Reading the chart</span></a>
+          <a class="meme" href="/memes/06-power-level.jpg" download><img src="/memes/06-power-level-thumb.jpg" width="540" height="540" loading="lazy" alt="$WEEB meme: Power level"><span>Power level</span></a>
+      </div>
+    </section>
   </main>
 
   <div class="palette" aria-hidden="true">
