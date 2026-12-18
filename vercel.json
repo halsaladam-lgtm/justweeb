@@ -1,6 +1,36 @@
 {
   "cleanUrls": true,
   "headers": [
-    { "source": "/(.*)\\.(png|webp|jpg|ttf)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+    {
+      "source": "/(.*)\\.(png|webp|jpg|ttf)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/buy",
+      "destination": "https://app.long.xyz/tokens/0x475d8843a1b57b1adcbafee1741dc28de8a51e18",
+      "permanent": false
+    },
+    {
+      "source": "/chart",
+      "destination": "https://dexscreener.com/robinhood/0xb90d8341960944cd267e6a8a3a51b30e429c5f7b85479db43e431959ebcf5fdd",
+      "permanent": false
+    },
+    {
+      "source": "/x",
+      "destination": "https://x.com/weebsony",
+      "permanent": false
+    },
+    {
+      "source": "/tg",
+      "destination": "https://t.me/weebsony",
+      "permanent": false
+    }
   ]
 }
