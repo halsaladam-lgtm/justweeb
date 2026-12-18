@@ -89,6 +89,17 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
 .ca .btn { font-size: 16px; padding: 6px 14px; box-shadow: 3px 3px 0 var(--ink); }
 .wide { grid-column: 1 / -1; }
 
+/* why SONY: the paint-drawn chain from a 3am episode to the pairing */
+.why { background: var(--yellow); border-top: 5px solid var(--ink); border-bottom: 5px solid var(--ink); padding: 30px 40px 34px; }
+.why h2 { margin: 0 0 18px; font-size: clamp(30px, 4vw, 44px); }
+.chain { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.chain li { background: #fff; border: 4px solid var(--ink); border-radius: 10px 16px 8px 14px; padding: 12px 16px; font-size: 20px;
+  font-weight: 700; box-shadow: 4px 4px 0 var(--ink); }
+.chain li.end { background: var(--sky); }
+.chain .arrow { background: none; border: 0; box-shadow: none; padding: 0; font-size: 34px; }
+.why p { margin: 18px 0 0; font-size: 19px; max-width: 70ch; }
+.tag.sub { font-size: clamp(18px, 2vw, 24px); -webkit-text-stroke: 4px var(--ink); margin-top: 10px; }
+
 /* episodes and memes */
 .gallery { padding: 0 40px 44px; background: #fff; }
 .gallery h2 { margin: 0 0 6px; font-size: 32px; }
@@ -120,6 +131,10 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
   .cloud { display: none; }
   .panels { grid-template-columns: 1fr; padding: 24px 16px 30px; }
   .gallery { padding: 0 16px 30px; }
+  .why { padding: 24px 16px 28px; }
+  .chain { flex-direction: column; align-items: stretch; gap: 8px; }
+  .chain li { font-size: 17px; }
+  .chain .arrow { transform: rotate(90deg); align-self: center; line-height: 1; }
   .memes { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .canvas { margin: 6px; }
 }
@@ -138,6 +153,7 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
   </div>
   <nav class="menubar" aria-label="Page">
     <a href="#about"><span>A</span>bout</a>
+    <a href="#why-sony"><span>W</span>hy SONY</a>
     <a href="#get"><span>G</span>et $WEEB</a>
     <a href="#episodes"><span>E</span>pisodes</a>
     <a href="#memes"><span>M</span>emes</a>
@@ -152,6 +168,7 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
       <div class="words">
         <h1>$WEEB</h1>
         <p class="tag">no thoughts. just anime.</p>
+        <p class="tag sub">paired with $SONY, the owner of Crunchyroll</p>
         <div class="actions">
           <a class="btn" id="buy" href="#get">Buy on Long</a>
           <a class="btn alt" id="x" href="#" hidden>Follow on X</a>
@@ -162,10 +179,25 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
         alt="A crudely drawn weeb in a purple hoodie and headband, holding up a cardboard sword next to a cup of noodles.">
     </section>
 
+    <section class="why" id="why-sony">
+      <h2>Why is $WEEB paired with SONY?</h2>
+      <ol class="chain">
+        <li>A weeb, 3am, one more episode</li>
+        <li class="arrow" aria-hidden="true">→</li>
+        <li>streamed on Crunchyroll</li>
+        <li class="arrow" aria-hidden="true">→</li>
+        <li>Crunchyroll is owned by Sony</li>
+        <li class="arrow" aria-hidden="true">→</li>
+        <li class="end">so $WEEB trades against SONY</li>
+      </ol>
+      <p>The anime a weeb streams at 3am is Sony's business. $WEEB is the meme that follows it: it trades on Long
+        against the SONY stock token on Robinhood Chain.</p>
+    </section>
+
     <div class="panels">
       <section class="sheet" id="about">
         <h2>What is $WEEB?</h2>
-        <p>The coin for the anime superfans. The headband guy with the cardboard katana and the cup noodles who has never once touched grass.</p>
+        <p>The coin for the anime superfans, paired with the company that streams their anime. The headband guy with the cardboard katana and the cup noodles who has never once touched grass.</p>
         <p>No roadmap essays. No promises. Just a weeb, a community and a chart.</p>
       </section>
 
@@ -211,7 +243,7 @@ h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: va
     <i style="background:#b5e61d"></i><i style="background:#99d9ea"></i><i style="background:#7092be"></i><i style="background:#c8bfe7"></i>
   </div>
   <footer class="status">
-    <p>A meme coin for fun, not an investment. Not affiliated with or endorsed by Sony.</p>
+    <p>A meme coin for fun, not an investment. Not affiliated with or endorsed by Sony or Crunchyroll.</p>
     <p>justweeb.xyz</p>
   </footer>
 </div>
