@@ -180,10 +180,10 @@ h1 { margin: 0; font-size: clamp(84px, 15vw, 190px); line-height: .95; color: va
 <script>
 // Fill these in at launch and the page updates itself. Empty means "not yet".
 const WEEB = {
-  contract: '',   // the token's address
-  long: '',       // the token's page on Long
-  x: '',          // e.g. https://x.com/...
-  telegram: '',   // e.g. https://t.me/...
+  contract: '0x475d8843a1b57b1adcbafee1741dc28de8a51e18',   // the token's address
+  long: 'https://app.long.xyz/tokens/0x475d8843a1b57b1adcbafee1741dc28de8a51e18',
+  x: 'https://x.com/weebsony',
+  telegram: 'https://t.me/weebsony',
 };
 const $ = (id) => document.getElementById(id);
 const ext = (a, url) => { a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; };
