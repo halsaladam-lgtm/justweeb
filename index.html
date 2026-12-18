@@ -44,17 +44,17 @@ body { margin: 0; font-family: "Comic Relief", "Comic Sans MS", "Comic Sans", cu
 .canvas { background: var(--sky); margin: 10px; border: 2px inset #fff; overflow: hidden; }
 
 /* hero */
-.hero { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; align-items: end; min-height: 560px;
-  padding: 40px 40px 0; }
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: end; min-height: 560px;
+  padding: 110px 40px 0; }
 .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 70px; background: var(--grass);
   border-top: 5px solid var(--ink); clip-path: polygon(0 12%, 6% 4%, 13% 14%, 21% 6%, 30% 12%, 38% 3%, 47% 13%, 55% 5%,
   64% 12%, 72% 4%, 81% 13%, 90% 5%, 100% 11%, 100% 100%, 0 100%); z-index: 0; }
 .words { position: relative; z-index: 2; align-self: center; padding-bottom: 90px; }
-h1 { margin: 0; font-size: clamp(84px, 15vw, 190px); line-height: .95; color: var(--yellow); letter-spacing: 1px;
+h1 { margin: 0; font-size: clamp(72px, 12vw, 172px); line-height: .95; color: var(--yellow); letter-spacing: 1px;
   -webkit-text-stroke: 7px var(--ink); paint-order: stroke fill; transform: rotate(-4deg); transform-origin: left; }
 .tag { margin: 18px 0 0 6px; font-size: clamp(24px, 3.2vw, 38px); font-weight: 700; color: #fff;
   -webkit-text-stroke: 5px var(--ink); paint-order: stroke fill; transform: rotate(-2deg); transform-origin: left; }
-.weeb { position: relative; z-index: 1; width: 100%; max-width: 520px; justify-self: center; display: block;
+.weeb { position: relative; z-index: 1; width: 100%; height: auto; max-width: 520px; justify-self: center; display: block;
   filter: drop-shadow(0 0 0 #fff) drop-shadow(4px 4px 0 rgba(0,0,0,.15)); }
 .cloud { position: absolute; z-index: 0; width: 160px; height: 60px; background: #fff; border: 4px solid var(--ink);
   border-radius: 60px; }
@@ -62,8 +62,8 @@ h1 { margin: 0; font-size: clamp(84px, 15vw, 190px); line-height: .95; color: va
   border-bottom: 0; border-radius: 60px 60px 0 0; }
 .cloud::before { width: 70px; height: 44px; left: 22px; top: -34px; }
 .cloud::after { width: 54px; height: 34px; left: 80px; top: -24px; }
-.cloud.c1 { left: 6%; top: 46px; }
-.cloud.c2 { left: 46%; top: 70px; transform: scale(.7); }
+.cloud.c1 { left: 5%; top: 44px; }
+.cloud.c2 { left: 40%; top: 36px; transform: scale(.7); }
 
 /* actions */
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 30px 0 0 6px; }
